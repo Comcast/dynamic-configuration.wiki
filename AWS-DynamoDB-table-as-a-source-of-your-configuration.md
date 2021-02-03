@@ -1,6 +1,6 @@
-If you run your application in AWS environment you could [manage your configuration properties](https://github.comcast.com/commerce-cx/dynocon/tree/main/dynocon-dynamodb) by adding or changing records into a DynamoDB table.
+If you run your application in AWS environment you could [manage your configuration properties](/Comcast/dynocon/tree/main/dynocon-dynamodb) by adding or changing records into a DynamoDB table.
 
-AWS DynamoDB configuration source is not in the default list of configuration sources provided by [Dynocon Core](https://github.comcast.com/commerce-cx/dynocon), you need to add the dependecy into your project:
+AWS DynamoDB configuration source is not in the default list of configuration sources provided by [Dynocon Core](/Comcast/dynocon), you need to add the dependecy into your project:
 
 ```xml
 <dependency>
