@@ -1,6 +1,6 @@
 If you run your application in AWS environment you could [manage your configuration properties](/Comcast/dynamic-configuration/tree/main/dynocon-dynamodb) by adding or changing records into a DynamoDB table.
 
-AWS DynamoDB configuration source is not in the default list of configuration sources provided by [Dynocon Core](/Comcast/dynocon), you need to add the dependecy into your project:
+AWS DynamoDB configuration source is not in the default list of configuration sources provided by [Dynocon Core](/Comcast/dynamic-configuration), you need to add the dependecy into your project:
 
 ```xml
 <dependency>
