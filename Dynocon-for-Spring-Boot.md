@@ -1,4 +1,4 @@
-You don't need to do anything special when using [the default configuration sources](/Comcast/dynocon/wiki). But modern Spring Boot applications are usually running in environments that require specific, not default, configuration source, AWS DynamoDB table for example. In this case, the source needs to be registered at the earliest stage of Spring Boot execution:
+You don't need to do anything special when using [the default configuration sources](/Comcast/dynamic-configuration/wiki). But modern Spring Boot applications are usually running in environments that require specific, not default, configuration source, AWS DynamoDB table for example. In this case, the source needs to be registered at the earliest stage of Spring Boot execution:
 
 ```java
 public class Application {
@@ -11,7 +11,7 @@ public class Application {
 }
 ```
 
-Don't forget to add the dependency which provides [AWS DynamoDB configuration source](/Comcast/dynocon/tree/main/dynocon-dynamodb):
+Don't forget to add the dependency which provides [AWS DynamoDB configuration source](/Comcast/dynamic-configuration/tree/main/dynocon-dynamodb):
 
 ```xml
 <dependency>
@@ -42,7 +42,7 @@ public class DynamodbPropertiesInitializer implements ApplicationListener<Applic
 }
 ```
 
-Now you have a new configuration source registered. The configuration source would poll the properties from a DynamoDB table named `config` ([the name could be changed](/Comcast/dynocon/wiki/AWS-DynamoDB-table-as-a-source-of-your-configuration#table-name-and-polling-interval)). The records in your DynamoDB table will be the properties the source will provide.
+Now you have a new configuration source registered. The configuration source would poll the properties from a DynamoDB table named `config` ([the name could be changed](/Comcast/dynamic-configuration/wiki/AWS-DynamoDB-table-as-a-source-of-your-configuration#table-name-and-polling-interval)). The records in your DynamoDB table will be the properties the source will provide.
 
 You can let the **Dynocon** know to use the configuration source by adding a line into your Spring Boot `application.properties` file:
 ```properties
