@@ -73,11 +73,11 @@ Assert.assertEquals(777, MY_COMPLEX_PROPERTY.get().getProp2());
 Open `service.json` file and update the value of any JSON field. You should see the change reflected in your code in less than 30 seconds.
 
 ### Next:
-- System and environment variables as the source of the configuration properties.
+- [System and environment variables as the source of the configuration properties.](Builtin-Dynocon-sources#static-sources)
 - Old fashioned `.properties` files as the source of the configuration properties.
-- URL as the source of the configuration properties.
+- [URL as the source of the configuration properties.](Builtin-Dynocon-sources#dynamic-sources)
 - Adding your own source of the configuration properties.
-- Adjusting polling interval.
+- [Adjusting polling interval.](Builtin-Dynocon-sources#additional-configuration-for-poll-urls)
 - Configuring your property sources.
 - [AWS DyanmoDB table as a configuration source](AWS-DynamoDB-table-as-a-source-of-your-configuration)
 - [**Dynocon** for Spring Boot](Dynocon-for-Spring-Boot)
