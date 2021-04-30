@@ -1,0 +1,1 @@
+# AWS S3 bucket as a source of your configuration
